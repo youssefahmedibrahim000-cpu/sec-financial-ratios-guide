@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>US SEC 10-K &amp; 10-Q Financial Ratios Reference Guide (2026)</title>
+  <meta name="description" content="Plain-English reference guide to US public company SEC 10-K and 10-Q financial ratios, accounting caveats, and December 2026 filing case studies." />
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; line-height: 1.65; color: #0a1438; max-width: 820px; margin: 40px auto; padding: 0 20px; }
+    h1 { font-size: 2rem; line-height: 1.2; }
+    h2 { margin-top: 2.2rem; border-bottom: 1px solid #e6e8f0; padding-bottom: 6px; }
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 0.95rem; }
+    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #e6e8f0; }
+    th { color: #5d6582; font-weight: 600; }
+    code { background: #f5f6fa; padding: 2px 6px; border-radius: 4px; }
+    a { color: #0a1438; }
+    .note { color: #5d6582; font-size: 0.92rem; }
+  </style>
+</head>
+<body>
+  <h1>US SEC 10-K &amp; 10-Q Financial Ratios Reference Guide</h1>
+  <p>A concise, open reference to core accounting ratios computed from US Securities and Exchange Commission (SEC EDGAR) annual and quarterly filings, including real edge-case examples from December 2026 reports.</p>
+
+  <h2>1. Core Ratio Formulas &amp; Accounting Caveats</h2>
+  <table>
+    <thead>
+      <tr><th>Ratio</th><th>Formula</th><th>Key Accounting Caveat</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Gross Margin</strong></td><td><code>Gross Profit / Revenue</code></td><td>Not applicable to banks and insurers, which do not report standard cost of sales.</td></tr>
+      <tr><td><strong>Operating Margin</strong></td><td><code>Operating Income / Revenue</code></td><td>Captures core operating leverage before interest and tax items.</td></tr>
+      <tr><td><strong>Free Cash Flow Margin</strong></td><td><code>(Operating Cash Flow - CapEx) / Revenue</code></td><td>Separates cash generation from non-cash accounting charges.</td></tr>
+      <tr><td><strong>Return on Equity (ROE)</strong></td><td><code>Net Income / Average Book Equity</code></td><td>Not meaningful when heavy buybacks or past losses leave negative or near-zero book equity.</td></tr>
+      <tr><td><strong>Current Ratio</strong></td><td><code>Current Assets / Current Liabilities</code></td><td>Subscription software and negative-working-capital retailers often sit below 1.00x due to upfront customer cash or deferred revenue.</td></tr>
+      <tr><td><strong>Cash Conversion Cycle (CCC)</strong></td><td><code>DSO + DIO - DPO</code></td><td>Negative CCC means a business collects cash from customers before paying suppliers.</td></tr>
+      <tr><td><strong>Altman Z'' (Book Basis)</strong></td><td><code>6.56(WC/TA) + 3.26(RE/TA) + 6.72(EBIT/TA) + 1.05(Eq/TL)</code></td><td>Above 2.6 = safe zone; below 1.1 = distress zone. Deferred revenue and buybacks can depress Z'' for cash-rich SaaS businesses.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>2. December 2026 SEC Filing Case Studies</h2>
+  <ul>
+    <li><strong>Negative Working Capital &amp; Thin Book Equity — <a href="https://insights.lynoriq.com/companies/hp-inc-hpq">HP Inc. (HPQ) FY2026 Form 10-K</a> (filed Dec 4, 2026):</strong> Revenue rose 9.5% to $60.53B with $2.42B net income and a 7/9 Piotroski F-score. Its cash conversion cycle reached <strong>-35 days</strong> (lower than 97% of 178 industry peers), while equity-to-assets sat at just 1.1%, illustrating why ROE and Debt-to-Equity must be flagged as not meaningful when book equity is tiny.</li>
+    <li><strong>Operating Leverage Breakout — <a href="https://insights.lynoriq.com/companies/argan-inc-agx">Argan Inc. (AGX) Q3 FY2027 Form 10-Q</a> (filed Dec 3, 2026):</strong> Quarterly revenue climbed 64.4% to $412.88M while net income nearly doubled (+99.8% to $61.42M), building on a 43.5% FY2026 free cash flow margin and a 4.88 Altman Z'' score (safe zone).</li>
+    <li><strong>Subscription Balance Sheet Contrast — <a href="https://insights.lynoriq.com/companies/veeva-systems-inc-veev">Veeva Systems (VEEV)</a> vs. <a href="https://insights.lynoriq.com/companies/docusign-inc-docu">DocuSign (DOCU)</a> &amp; <a href="https://insights.lynoriq.com/companies/salesforce-inc-crm">Salesforce (CRM)</a> (Q3 FY2027 10-Qs, filed Dec 3–4, 2026):</strong> DocuSign expanded Q3 operating income +63.5% on +9.6% revenue growth and carries a 32.9% FY26 FCF margin yet shows a -0.94 Altman Z'' due to deferred revenue and a 0.73x current ratio. Veeva posted +28.9% Q3 net income growth alongside a 4.89x current ratio and an 11.21 Altman Z''.</li>
+  </ul>
+
+  <h2>3. Live SEC Data &amp; Full Methodology</h2>
+  <p>Inspect newly filed 10-K and 10-Q reports, 5-year historical ratios, and industry peer medians (free, no login required) on <a href="https://insights.lynoriq.com/live-filings">LYNORIQ Insights Live Filings</a>, or review the complete calculation and winsorization rules on the <a href="https://insights.lynoriq.com/methodology">LYNORIQ Insights Methodology</a> page.</p>
+  <p class="note">For information and educational reference only, not investment advice. All figures sourced from official US SEC EDGAR filings.</p>
+</body>
+</html>
